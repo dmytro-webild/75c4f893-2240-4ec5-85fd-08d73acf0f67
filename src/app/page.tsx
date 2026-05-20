@@ -47,7 +47,7 @@ export default function LandingPage() {
       tag="طازجة يومياً"
       mediaItems={[
         { imageSrc: "http://img.b2bpic.net/free-photo/freshly-baked-bread-rustic-wooden-table-generated-by-ai_188544-26985.jpg", imageAlt: "مخبوزات" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-woman-working-bakery_23-2150273143.jpg", imageAlt: "خبز طازج" },
+        { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DzaT9rzSUE8dqVm9V18In6b1NT/uploaded-1779288182823-5zy5yqm9.jpg", imageAlt: "خبز طازج" },
       ]}
       mediaAnimation="blur-reveal"
       rating={5}
@@ -72,9 +72,9 @@ export default function LandingPage() {
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={false}
       products={[
-        { id: "1", brand: "Sosa", name: "كرواسون كلاسيكي", price: "$4.50", rating: 5, reviewCount: "120", imageSrc: "http://img.b2bpic.net/free-photo/delicious-croissant-arrangement_23-2148531596.jpg" },
-        { id: "2", brand: "Sosa", name: "كعكة الشوكولاتة الفاخرة", price: "$45.00", rating: 5, reviewCount: "85", imageSrc: "http://img.b2bpic.net/free-photo/close-up-cake-slice-plate-with-golden-fork_23-2148579293.jpg" },
-        { id: "3", brand: "Sosa", name: "إكلير الفانيليا", price: "$3.75", rating: 4, reviewCount: "64", imageSrc: "http://img.b2bpic.net/free-photo/freshly-baked-homemade-bread-cut-into-pieces_166373-794.jpg" },
+        { id: "1", brand: "Sosa", name: "جاتوة ", price: "30EGP", rating: 5, reviewCount: "120", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DzaT9rzSUE8dqVm9V18In6b1NT/uploaded-1779288053095-1qq12a5r.jpg" },
+        { id: "2", brand: "Sosa", name: "كعكة الشوكولاتة الفاخرة", price: "30 EGP", rating: 5, reviewCount: "85", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DzaT9rzSUE8dqVm9V18In6b1NT/uploaded-1779287905084-aa14drs7.jpg" },
+        { id: "3", brand: "Sosa", name: "إكلير الفانيليا", price: "35EGP", rating: 4, reviewCount: "64", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DzaT9rzSUE8dqVm9V18In6b1NT/uploaded-1779287883492-47cnhdk0.jpg" },
       ]}
       title="قائمة منتجاتنا"
       description="اكتشف تشكيلتنا من الحلويات المصنوعة يدوياً، من الأصناف الكلاسيكية إلى التخصصات الموسمية."
@@ -103,7 +103,7 @@ export default function LandingPage() {
         { id: "1", title: "هل توفرون خيارات نباتية أو خالية من الجلوتين؟", content: "نعم! نهتم بالاحتياجات الغذائية لعملائنا، تواصل معنا لمعرفة الخيارات المتاحة." },
         { id: "2", title: "كم المدة المطلوبة لطلب الكعك المخصص؟", content: "للطلبات العادية، يرجى الطلب قبل 48 ساعة. للمناسبات الكبيرة، يرجى التواصل معنا مسبقاً." },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/bakery-with-window-that-has-word-bread-it_188544-16068.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DzaT9rzSUE8dqVm9V18In6b1NT/uploaded-1779288283992-hukvzfyb.jpg"
       title="الأسئلة الشائعة"
       description="هل لديك استفسارات بخصوص المكونات أو الطلبات؟ نحن هنا للمساعدة."
       faqsAnimation="blur-reveal"
@@ -140,7 +140,8 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer" style={{ direction: "rtl" }}>
       <FooterCard
-      logoText="مخبز سوسا"
+      logoText="             
+Sosa "
       copyrightText="© 2025 مخبز سوسا. جميع الحقوق محفوظة."
     />
   </div>
