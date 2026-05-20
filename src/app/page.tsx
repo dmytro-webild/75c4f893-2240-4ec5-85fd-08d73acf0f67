@@ -47,7 +47,7 @@ export default function LandingPage() {
       <HeroSplitDualMedia
       background={{
         variant: "gradient-bars"}}
-      title="Handcrafted Sweets for Every Occasion"
+      title=" حلويات مصنوعة يدوياً لكل مناسبة"
       description="At Sosa, we bake happiness into every bite. From artisanal pastries to custom celebration cakes, discover your new favorite treat."
       tag="Daily Freshness"
       mediaItems={[
@@ -65,9 +65,9 @@ export default function LandingPage() {
   <div id="about" data-section="about">
       <TextSplitAbout
       useInvertedBackground={true}
-      title="Our Story"
+      title="قصتنا "
       description={[
-        "Founded on a love for simple, honest ingredients, Sosa has grown from a home kitchen experiment to your neighborhood bakery.",        "Every pastry is crafted by hand, every cake baked to order, and every recipe is a piece of our history."]}
+        "انطلقت شرك   Sosa  وسا من حب المكونات البسيطة والصادقة، ونمت من تجربة مطبخ منزلي إلى مخبز حيك.",        "كل قطعة معجنات مصنوعة يدوياً، وكل كعكة تُخبز حسب الطلب، وكل وصفة هي جزء من تاريخنا"]}
     />
   </div>
 
