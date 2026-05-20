@@ -24,6 +24,7 @@ export default function LandingPage() {
             <NavbarLayoutFloatingInline
               navItems={[]}
               brandName="Sosa"
+              button={{ text: "Contact" }}
             />
         </div>
 
